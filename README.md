@@ -3,6 +3,8 @@
 [![PyPI version](https://img.shields.io/pypi/v/lightning-memory.svg)](https://pypi.org/project/lightning-memory/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-singularityjason-lightning-memory-ad39c11a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-singularityjason-lightning-memory-ad39c11a)
+
 
 Persistent memory for AI agents in the Lightning economy.
 
